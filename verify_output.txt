@@ -1,0 +1,21 @@
+﻿Loading model from: runs/detect/train17/weights/best.pt
+
+Running AI Garbage Detection...
+
+
+image 1/1 C:\Users\Mugdha\Downloads\scratch\scratch\cleanchain_ai\dirty.png: 640x640 1 Bottle cap, 1 Bottle, 31 Cans, 5 Cartons, 1 Cup, 2 Other plastics, 4 Papers, 3 Plastic bag - wrappers, 1 Plastic container, 1 Styrofoam piece, 6 Unlabeled litters, 101.5ms
+Speed: 3.3ms preprocess, 101.5ms inference, 1.3ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 C:\Users\Mugdha\Downloads\scratch\scratch\cleanchain_ai\clean.png: 384x640 (no detections), 64.6ms
+Speed: 1.6ms preprocess, 64.6ms inference, 0.6ms postprocess per image at shape (1, 3, 384, 640)
+----- CLEANUP VERIFICATION RESULT -----
+
+Before Garbage Count: 56
+After Garbage Count: 0
+Garbage Removed: 56
+Cleanliness Score: 100.0 %
+Fraud Detected: False
+
+Annotated Images Saved At:
+verification_results/dirty.png
+verification_results/clean.png
