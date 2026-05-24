@@ -1,0 +1,31 @@
+{
+  "name": "cleanchain-blockchain",
+  "version": "1.0.0",
+  "description": "Blockchain module for CleanChain CSR verification system",
+  "main": "index.js",
+  
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "deploy": "npx hardhat run scripts/deploy.js --network amoy",
+    "test": "npx hardhat test"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^4.9.5",
+    "hardhat": "^2.22.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shraaaa17/CLEANCHAIN.AI.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/shraaaa17/CLEANCHAIN.AI/issues"
+  },
+  "homepage": "https://github.com/shraaaa17/CLEANCHAIN.AI#readme"
+}

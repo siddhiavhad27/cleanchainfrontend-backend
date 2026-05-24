@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+motor
+pydantic[email]
+requests
+python-dotenv
+pillow
+python-multipart
+aiofiles
+ultralytics
+opencv-python
+torch
+torchvision
